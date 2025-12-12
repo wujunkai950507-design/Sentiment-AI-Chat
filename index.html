@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI 情緒分析聊天系統</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>AI 情緒分析聊天系統</h1>
+      <p class="subtitle">輸入一句話，系統會判斷是正向、中性還是負向情緒。</p>
+    </header>
+
+    <main>
+      <!-- 聊天視窗 -->
+      <section class="card chat-card">
+        <div id="chatWindow" class="chat-window">
+          <div class="placeholder">尚無對話，請先輸入一句話開始測試情緒分析。</div>
+        </div>
+
+        <!-- 輸入區 -->
+        <div class="input-row">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="輸入訊息，例如：今天心情很好，對未來充滿期待。"
+          />
+          <button id="sendBtn">送出</button>
+        </div>
+      </section>
+
+      <!-- 說明區 -->
+      <section class="card info-card">
+        <h2>系統說明</h2>
+        <p>本系統示範自然語言處理（NLP）中的情緒分析應用：</p>
+        <ul>
+          <li>使用者輸入一句中文或英文訊息。</li>
+          <li>前端將訊息送往 AI 模型（可串接 HuggingFace Sentiment API）。</li>
+          <li>模型回傳情緒標籤（正向 / 中性 / 負向）與信心分數。</li>
+          <li>系統將結果以顏色與標籤顯示在聊天紀錄中。</li>
+        </ul>
+        <p class="small">
+          ※ Demo 版本先使用前端模擬情緒分析，
+          未來可改為呼叫雲端情緒分析 API，作為正式 AI 服務。
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>作者：<span class="author">（吳浚愷）</span> ｜ AI 情緒分析聊天系統 ｜ 2025 資工系轉學考作品</p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
